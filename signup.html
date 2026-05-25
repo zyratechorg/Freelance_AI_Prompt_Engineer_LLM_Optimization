@@ -56,15 +56,13 @@
                 <p class="text-silver/40 mb-8 text-sm text-center">Start your journey into high-fidelity prompt optimization.</p>
 
                 <form class="space-y-4">
-                    <div class="grid grid-cols-2 gap-4">
-                        <div>
-                            <label class="block text-xs font-medium text-silver/40 uppercase mb-2">First Name</label>
-                            <input type="text" class="w-full bg-graphite border border-white/10 rounded-lg px-4 py-3 focus:outline-none focus:border-emerald/50 text-white transition-colors" placeholder="Alex">
-                        </div>
-                        <div>
-                            <label class="block text-xs font-medium text-silver/40 uppercase mb-2">Last Name</label>
-                            <input type="text" class="w-full bg-graphite border border-white/10 rounded-lg px-4 py-3 focus:outline-none focus:border-emerald/50 text-white transition-colors" placeholder="Thorne">
-                        </div>
+                    <div>
+                        <label class="block text-xs font-medium text-silver/40 uppercase mb-2">First Name</label>
+                        <input type="text" class="w-full bg-graphite border border-white/10 rounded-lg px-4 py-3 focus:outline-none focus:border-emerald/50 text-white transition-colors" placeholder="Alex">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-medium text-silver/40 uppercase mb-2">Last Name</label>
+                        <input type="text" class="w-full bg-graphite border border-white/10 rounded-lg px-4 py-3 focus:outline-none focus:border-emerald/50 text-white transition-colors" placeholder="Thorne">
                     </div>
                     <div>
                         <label class="block text-xs font-medium text-silver/40 uppercase mb-2">Company / Organization</label>
@@ -76,7 +74,27 @@
                     </div>
                     <div>
                         <label class="block text-xs font-medium text-silver/40 uppercase mb-2">Create Password</label>
-                        <input type="password" class="w-full bg-graphite border border-white/10 rounded-lg px-4 py-3 focus:outline-none focus:border-emerald/50 text-white transition-colors" placeholder="â€¢â€¢â€¢â€¢â€¢â€¢â€¢â€¢">
+                        <div class="relative">
+                            <input type="password" class="w-full bg-graphite border border-white/10 rounded-lg px-4 py-3 focus:outline-none focus:border-emerald/50 text-white transition-colors pr-12" placeholder="Min. 8 characters">
+                            <button type="button" class="password-toggle absolute right-4 top-1/2 -translate-y-1/2 text-silver/40 hover:text-white transition-colors" title="Toggle Password Visibility">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" />
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                    <div>
+                        <label class="block text-xs font-medium text-silver/40 uppercase mb-2">Confirm Password</label>
+                        <div class="relative">
+                            <input type="password" class="w-full bg-graphite border border-white/10 rounded-lg px-4 py-3 focus:outline-none focus:border-emerald/50 text-white transition-colors pr-12" placeholder="Confirm your password">
+                            <button type="button" class="password-toggle absolute right-4 top-1/2 -translate-y-1/2 text-silver/40 hover:text-white transition-colors" title="Toggle Password Visibility">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" />
+                                </svg>
+                            </button>
+                        </div>
                     </div>
                     
                     <div class="py-4">
@@ -104,8 +122,8 @@
                             <span class="text-sm font-medium text-white">Google</span>
                         </button>
                         <button type="button" class="flex items-center justify-center gap-2 border border-white/10 rounded-lg py-3 hover:bg-white/5 transition-colors">
-                            <svg class="w-4 h-4 fill-white" viewBox="0 0 24 24">
-                                <path d="M17.05 20.28c-.96.95-2.44 1.78-3.99 1.77-1.53-.02-2.46-.73-3.69-.73-1.23 0-2.3.73-3.71.76-1.55.03-3.15-.9-4.22-2.06-2.25-2.45-3.02-7.14-1.2-10.29 1.04-1.81 2.92-2.95 4.79-2.95 1.4 0 2.5.81 3.51.81 1.02 0 2.37-.92 4.07-.92 1.6 0 3.2.73 4.25 2.06-3.58 2.11-2.96 6.94 1.12 8.52-.7 1.73-1.88 3.5-2.93 5zM12.03 5.4c-.02-2.61 2.25-4.78 4.67-4.4 0 0 .3 2.86-2.25 5.16-1.12 1.02-2.4 1.83-2.42-0.76z"/>
+                            <svg class="w-4 h-4 fill-white" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M12.152 6.896c-.548 0-1.711-.516-2.861-.516-1.51 0-2.899.855-3.662 2.18-1.54 2.68-.393 6.648 1.11 8.81.732 1.059 1.59 2.249 2.732 2.209 1.102-.041 1.516-.708 2.846-.708s1.705.708 2.864.686c1.179-.02 1.942-1.079 2.671-2.14 1.258-1.848 1.488-2.348 1.548-2.457-.029-.02-2.138-.819-2.158-3.267-.02-2.049 1.677-3.037 1.755-3.087-.962-1.408-2.449-1.567-2.981-1.606-1.424-.112-2.368.516-2.864.516zm1.962-4.103c.631-.767 1.053-1.83 1.053-2.793-.01 0-.97.04-1.593.766-.549.638-.98 1.702-.98 2.747.07.01.889.049 1.52-.72z"/>
                             </svg>
                             <span class="text-sm font-medium text-white">Apple</span>
                         </button>
