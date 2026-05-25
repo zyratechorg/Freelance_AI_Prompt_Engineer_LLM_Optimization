@@ -3,10 +3,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About | NeuroPrompt Lab</title>
+    <title>About Alex Thorne | AI Prompt Engineer & LLM Specialist</title>
+    <meta name="description" content="Learn about Alex Thorne, an independent AI prompt engineer and LLM optimization specialist with hands-on experience optimizing language models for startups and product teams.">
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" href="index.css">
-    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%232d5a4c'/><text x='50%25' y='50%25' dominant-baseline='middle' text-anchor='middle' font-size='60' font-family='sans-serif' font-weight='bold' fill='%23c5a059'>N</text></svg>">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%232d5a4c'/><text x='50%25' y='50%25' dominant-baseline='middle' text-anchor='middle' font-size='60' font-family='sans-serif' font-weight='bold' fill='%23ffffff'>A</text></svg>">
     <script>
         tailwind.config = {
             theme: {
@@ -34,28 +35,27 @@
                 <div class="flex items-center gap-2">
                     <a href="index.html" class="flex items-center gap-2 hover:opacity-80 transition-opacity">
                         <div class="w-10 h-10 bg-emerald rounded-lg flex items-center justify-center border border-white/10">
-                            <span class="text-gold font-bold text-xl">N</span>
+                            <span class="text-white font-medium text-xl">A</span>
                         </div>
-                        <span class="text-2xl font-bold tracking-tight text-white">NP <span class="text-gold">Lab</span></span>
+                        <span class="text-2xl font-medium tracking-tight text-white">Alex <span class="text-emerald">Thorne</span></span>
                     </a>
                 </div>
                 <div class="hidden lg:flex items-center space-x-8">
                     <a href="index.html" class="text-silver hover:text-gold transition-colors">Home</a>
-                    <a href="home2.html" class="text-silver hover:text-gold transition-colors">Home 2</a>
                     <a href="about.html" class="text-gold hover:text-white transition-colors">About</a>
                     <a href="services.html" class="text-silver hover:text-gold transition-colors">Services</a>
+                    <a href="prompts.html" class="text-silver hover:text-gold transition-colors">Prompt Library</a>
                     <a href="case-studies.html" class="text-silver hover:text-gold transition-colors">Case Studies</a>
                     <a href="contact.html" class="text-silver hover:text-gold transition-colors">Contact</a>
                 </div>
-
                 <div class="hidden lg:flex items-center space-x-4">
                     <button id="theme-toggle" class="w-9 h-9 flex items-center justify-center border border-white/10 rounded-lg hover:bg-white/5 transition-colors" title="Toggle Theme">
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z" />
                         </svg>
                     </button>
-                    <button id="rtl-toggle" class="h-9 px-3 text-[10px] font-bold border border-white/10 rounded-lg hover:bg-white/5 transition-colors uppercase tracking-widest">RTL</button>
-                    <a href="signup.html" class="bg-gold text-charcoal px-6 py-2 rounded-full font-semibold hover:bg-white transition-all">Sign Up</a>
+                    <button id="rtl-toggle" class="h-9 px-3 text-[10px] font-medium border border-white/10 rounded-lg hover:bg-white/5 transition-colors uppercase tracking-widest">RTL</button>
+                    <a href="signup.html" class="bg-emerald text-white px-6 py-2 rounded-full font-medium hover:bg-emerald/80 transition-all">Sign Up</a>
                 </div>
 
                 <div class="lg:hidden">
@@ -70,27 +70,26 @@
         <!-- Mobile Menu -->
         <div id="mobile-menu" class="hidden flex-col bg-graphite/98 backdrop-blur-xl border-b border-white/10 lg:hidden p-8 space-y-8 absolute top-20 left-0 w-full shadow-2xl z-40">
             <div class="flex flex-col space-y-4">
-                <a href="index.html" class="text-3xl font-bold text-silver hover:text-gold transition-colors border-b border-white/5 pb-4">Home</a>
-                <a href="home2.html" class="text-2xl font-semibold text-silver hover:text-gold transition-colors border-b border-white/5 pb-4">Home 2</a>
-                <a href="about.html" class="text-2xl font-semibold text-gold hover:text-white transition-colors border-b border-white/5 pb-4">About</a>
-                <a href="services.html" class="text-2xl font-semibold text-silver hover:text-gold transition-colors border-b border-white/5 pb-4">Services</a>
-                <a href="case-studies.html" class="text-2xl font-semibold text-silver hover:text-gold transition-colors border-b border-white/5 pb-4">Case Studies</a>
-                <a href="contact.html" class="text-2xl font-semibold text-silver hover:text-gold transition-colors border-b border-white/5 pb-4">Contact</a>
+                <a href="index.html" class="text-3xl font-medium text-silver hover:text-gold transition-colors border-b border-white/5 pb-4">Home</a>
+                <a href="about.html" class="text-2xl font-medium text-gold hover:text-white transition-colors border-b border-white/5 pb-4">About</a>
+                <a href="services.html" class="text-2xl font-medium text-silver hover:text-gold transition-colors border-b border-white/5 pb-4">Services</a>
+                <a href="prompts.html" class="text-2xl font-medium text-silver hover:text-gold transition-colors border-b border-white/5 pb-4">Prompt Library</a>
+                <a href="case-studies.html" class="text-2xl font-medium text-silver hover:text-gold transition-colors border-b border-white/5 pb-4">Case Studies</a>
+                <a href="contact.html" class="text-2xl font-medium text-silver hover:text-gold transition-colors border-b border-white/5 pb-4">Contact</a>
             </div>
-            
             <div class="pt-4">
                 <div class="flex items-center justify-between mb-8">
-                    <span class="text-xs uppercase tracking-[0.2em] text-silver/40 font-bold">Preferences</span>
+                    <span class="text-xs uppercase tracking-[0.2em] text-silver/40 font-medium">Preferences</span>
                     <div class="flex gap-4">
                         <button id="theme-toggle-mobile" class="w-12 h-12 flex items-center justify-center border border-white/10 rounded-xl hover:bg-white/5 transition-all active:scale-95" title="Toggle Theme">
                             <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z" />
                             </svg>
                         </button>
-                        <button id="rtl-toggle-mobile" class="h-12 px-6 text-xs font-bold border border-white/10 rounded-xl hover:bg-white/5 transition-all active:scale-95 uppercase tracking-widest">RTL</button>
+                        <button id="rtl-toggle-mobile" class="h-12 px-6 text-xs font-medium border border-white/10 rounded-xl hover:bg-white/5 transition-all active:scale-95 uppercase tracking-widest">RTL</button>
                     </div>
                 </div>
-                <a href="signup.html" class="block w-full text-center py-5 bg-gold text-charcoal rounded-xl font-bold text-xl hover:bg-white hover:shadow-xl hover:shadow-gold/20 transition-all active:scale-95">Get Started</a>
+                <a href="signup.html" class="block w-full text-center py-5 bg-emerald text-white rounded-xl font-medium text-xl hover:bg-emerald/80 hover:shadow-xl transition-all active:scale-95">Get Started</a>
             </div>
         </div>
     </nav>
@@ -104,25 +103,45 @@
         
         <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
             <div class="max-w-4xl mx-auto reveal">
-                <span class="inline-block px-4 py-1 rounded-full border border-emerald/30 bg-emerald/10 text-emerald text-sm font-medium mb-6 uppercase tracking-widest">Our Genesis</span>
-                <h1 class="text-5xl md:text-7xl font-bold leading-tight mb-8 text-white">
+                <span class="inline-block py-1 pl-[calc(1rem+0.1em)] pr-4 rounded-full border border-emerald/30 bg-emerald/10 text-emerald text-sm font-medium mb-6 uppercase tracking-widest">Our Genesis</span>
+                <h1 class="text-5xl md:text-7xl font-medium leading-tight mb-8 text-white">
                     Bridging Intent and <span class="text-gradient">Intelligence</span>
                 </h1>
                 <p class="text-xl text-silver/80 mb-10 leading-relaxed mx-auto max-w-2xl">
-                    NeuroPrompt Lab was founded on the principle that the most powerful component of AI is the bridge between human intention and machine comprehension.
+                    I'm Alex Thorne â€” an independent AI prompt engineer who believes the most powerful component of any AI system is the precision with which you communicate with it.
                 </p>
             </div>
         </div>
     </header>
+
+    <!-- Statistics -->
+    <section class="section-padding bg-emerald/5 border-y border-emerald/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-12 text-center reveal">
+                <div>
+                    <div class="text-5xl font-medium text-emerald mb-4">150+</div>
+                    <p class="text-silver/60">Custom Prompts Engineered</p>
+                </div>
+                <div>
+                    <div class="text-5xl font-medium text-emerald mb-4">30+</div>
+                    <p class="text-silver/60">Clients & Projects Completed</p>
+                </div>
+                <div>
+                    <div class="text-5xl font-medium text-emerald mb-4">-40%</div>
+                    <p class="text-silver/60">Avg. Token Cost Reduction</p>
+                </div>
+            </div>
+        </div>
+    </section>
 
     <!-- Story Section -->
     <section class="section-padding">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="grid grid-cols-1 lg:grid-cols-2 gap-20 items-center">
                 <div class="reveal text-center">
-                    <h2 class="text-3xl font-bold mb-8">The AI Research Journey</h2>
-                    <p class="text-silver/60 mb-6 leading-relaxed max-w-xl mx-auto">Starting as a research initiative exploring the attention mechanisms of early transformer models, NeuroPrompt Lab evolved into a full-scale optimization studio. We believe that 'Prompting' is not just text—it is engineering at the intersection of linguistics and mathematics.</p>
-                    <p class="text-silver/60 leading-relaxed max-w-xl mx-auto">Today, we help global enterprises navigate the complexities of LLM deployment, ensuring their AI solutions are safe, accurate, and cost-effective.</p>
+                    <h2 class="text-3xl font-medium mb-8">My Journey Into LLM Engineering</h2>
+                    <p class="text-silver/60 mb-6 leading-relaxed max-w-xl mx-auto">I started as a self-taught developer fascinated by how transformer models reason. After spending years studying attention mechanisms and prompt behavior, I pivoted fully into independent LLM optimization work. I believe that 'prompting' is not just text â€” it's engineering at the intersection of linguistics, psychology, and mathematics.</p>
+                    <p class="text-silver/60 leading-relaxed max-w-xl mx-auto">Today, I help tech startups, indie developers, and SaaS product teams navigate the complexities of LLM integration â€” ensuring their AI features are accurate, cost-effective, and genuinely useful.</p>
                 </div>
                 <div class="relative reveal">
                     <div class="aspect-square glass rounded-3xl overflow-hidden">
@@ -137,25 +156,25 @@
     <!-- Timeline -->
     <section class="section-padding bg-graphite/20">
         <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
-            <h2 class="text-3xl font-bold mb-20 text-center">Milestones of <span class="text-gold">Intelligence</span></h2>
+            <h2 class="text-3xl font-medium mb-20 text-center">Career <span class="text-gold">Milestones</span></h2>
             <div class="relative border-l border-white/10 ml-4 space-y-12">
                 <div class="relative pl-12 reveal">
-                    <div class="absolute -left-[9px] top-0 w-4 h-4 bg-gold rounded-full shadow-[0_0_10px_#c5a059]"></div>
-                    <span class="text-gold font-bold text-sm uppercase tracking-widest">2023 Q1</span>
-                    <h3 class="text-xl font-bold text-white mt-2">Foundational Research</h3>
-                    <p class="text-silver/40 text-sm mt-2">Exploration of Chain-of-Thought prompting for complex mathematical reasoning in LLMs.</p>
+                    <div class="absolute -left-[9px] top-0 w-4 h-4 bg-emerald rounded-full shadow-[0_0_10px_rgba(45,90,76,0.6)]"></div>
+                    <span class="text-emerald font-medium text-sm uppercase tracking-widest">2022 Q3</span>
+                    <h3 class="text-xl font-medium text-white mt-2">First Freelance LLM Project</h3>
+                    <p class="text-silver/40 text-sm mt-2">Built my first production-grade prompt system for a SaaS startup's AI writing assistant â€” reduced hallucination rate by 38%.</p>
                 </div>
                 <div class="relative pl-12 reveal">
                     <div class="absolute -left-[9px] top-0 w-4 h-4 bg-emerald rounded-full"></div>
-                    <span class="text-emerald font-bold text-sm uppercase tracking-widest">2024 Q2</span>
-                    <h3 class="text-xl font-bold text-white mt-2">Enterprise Scaling</h3>
-                    <p class="text-silver/40 text-sm mt-2">Deployment of automated prompt testing frameworks for three Fortune 500 tech companies.</p>
+                    <span class="text-emerald font-medium text-sm uppercase tracking-widest">2023 Q2</span>
+                    <h3 class="text-xl font-medium text-white mt-2">RAG & Chain-of-Thought Specialization</h3>
+                    <p class="text-silver/40 text-sm mt-2">Deployed RAG architectures and CoT prompt frameworks for three growing developer-tool startups, cutting API costs by 40%.</p>
                 </div>
                 <div class="relative pl-12 reveal">
                     <div class="absolute -left-[9px] top-0 w-4 h-4 bg-silver rounded-full"></div>
-                    <span class="text-silver font-bold text-sm uppercase tracking-widest">2025 Q4</span>
-                    <h3 class="text-xl font-bold text-white mt-2">NeuroPrompt V2</h3>
-                    <p class="text-silver/40 text-sm mt-2">Launch of the proprietary LLM Benchmarking Dashboard and RAG optimization suite.</p>
+                    <span class="text-silver font-medium text-sm uppercase tracking-widest">2024 Q4</span>
+                    <h3 class="text-xl font-medium text-white mt-2">Agentic Systems & Prompt Library</h3>
+                    <p class="text-silver/40 text-sm mt-2">Launched this platform to share my prompt engineering toolkit â€” offering consulting, optimization sprints, and a curated prompt library.</p>
                 </div>
             </div>
         </div>
@@ -164,51 +183,31 @@
     <!-- Skills & Tools -->
     <section class="section-padding">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <h2 class="text-4xl font-bold mb-16 text-center">Our <span class="text-emerald">Technological Stack</span></h2>
+            <h2 class="text-4xl font-medium mb-16 text-center">My <span class="text-emerald">Technological Stack</span></h2>
             <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-6 reveal">
                 <div class="glass p-6 text-center hover:border-gold/50 transition-colors">
-                    <div class="font-bold text-white">GPT-4o</div>
+                    <div class="font-medium text-white">GPT-4o</div>
                     <div class="text-[10px] text-silver/40 mt-1">Multi-modal</div>
                 </div>
                 <div class="glass p-6 text-center hover:border-gold/50 transition-colors">
-                    <div class="font-bold text-white">Claude 3.5</div>
+                    <div class="font-medium text-white">Claude 3.5</div>
                     <div class="text-[10px] text-silver/40 mt-1">Reasoning</div>
                 </div>
                 <div class="glass p-6 text-center hover:border-gold/50 transition-colors">
-                    <div class="font-bold text-white">Llama 3</div>
+                    <div class="font-medium text-white">Llama 3</div>
                     <div class="text-[10px] text-silver/40 mt-1">OSS Excellence</div>
                 </div>
                 <div class="glass p-6 text-center hover:border-gold/50 transition-colors">
-                    <div class="font-bold text-white">LangChain</div>
+                    <div class="font-medium text-white">LangChain</div>
                     <div class="text-[10px] text-silver/40 mt-1">Orchestration</div>
                 </div>
                 <div class="glass p-6 text-center hover:border-gold/50 transition-colors">
-                    <div class="font-bold text-white">Pinecone</div>
+                    <div class="font-medium text-white">Pinecone</div>
                     <div class="text-[10px] text-silver/40 mt-1">Vector Search</div>
                 </div>
                 <div class="glass p-6 text-center hover:border-gold/50 transition-colors">
-                    <div class="font-bold text-white">Python</div>
+                    <div class="font-medium text-white">Python</div>
                     <div class="text-[10px] text-silver/40 mt-1">Core Logic</div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Statistics -->
-    <section class="section-padding bg-emerald/5 border-y border-emerald/10">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-12 text-center reveal">
-                <div>
-                    <div class="text-5xl font-bold text-gold mb-4">12M+</div>
-                    <p class="text-silver/60">Tokens Optimized Daily</p>
-                </div>
-                <div>
-                    <div class="text-5xl font-bold text-gold mb-4">45+</div>
-                    <p class="text-silver/60">Enterprise LLM Clusters</p>
-                </div>
-                <div>
-                    <div class="text-5xl font-bold text-gold mb-4">99.9%</div>
-                    <p class="text-silver/60">Uptime on Production Prompts</p>
                 </div>
             </div>
         </div>
@@ -218,42 +217,42 @@
     <section class="section-padding bg-graphite/20 relative">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center mb-16 reveal">
-                <h2 class="text-4xl font-bold mb-6">The <span class="text-emerald">Cognitive</span> Blueprint</h2>
-                <p class="text-silver/60 max-w-2xl mx-auto">Our research team utilizes advanced psychological and mathematical frameworks to engineer superior model performance.</p>
+                <h2 class="text-4xl font-medium mb-6">The <span class="text-emerald">Cognitive</span> Blueprint</h2>
+                <p class="text-silver/60 max-w-2xl mx-auto">I apply advanced psychological and mathematical frameworks to engineer superior model performance â€” from tree-of-thought reasoning to dynamic few-shotting.</p>
             </div>
             <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
                 <div class="p-10 glass rounded-3xl reveal">
-                    <h4 class="text-2xl font-bold mb-4 text-gold">Tree-of-Thought (ToT)</h4>
+                    <h4 class="text-2xl font-medium mb-4 text-gold">Tree-of-Thought (ToT)</h4>
                     <p class="text-silver/60 leading-relaxed">By allowing models to explore multiple reasoning paths simultaneously and evaluate their own progress, we solve high-complexity logical puzzles that stall standard prompting techniques.</p>
                 </div>
                 <div class="p-10 glass rounded-3xl reveal" style="transition-delay: 100ms">
-                    <h4 class="text-2xl font-bold mb-4 text-emerald">Dynamic Few-Shotting</h4>
+                    <h4 class="text-2xl font-medium mb-4 text-emerald">Dynamic Few-Shotting</h4>
                     <p class="text-silver/60 leading-relaxed">Our proprietary RAG-enhanced few-shot systems inject contextually relevant examples in real-time, grounding model outputs in your specific corporate data.</p>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Global Research Network -->
+    <!-- Clients & Community -->
     <section class="section-padding border-t border-white/5">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex flex-col lg:flex-row justify-between items-center gap-12">
                 <div class="flex-1 reveal text-center">
-                    <h2 class="text-4xl font-bold mb-6">A Global <br><span class="text-gold">Intelligence</span> Network</h2>
-                    <p class="text-silver/60 max-w-xl mx-auto">We collaborate with the world's leading AI labs and hardware providers to ensure our prompt architectures are optimized for next-generation silicon and transformer variants.</p>
+                    <h2 class="text-4xl font-medium mb-6">Who I <br><span class="text-gold">Work With</span></h2>
+                    <p class="text-silver/60 max-w-xl mx-auto">I partner directly with founders, product managers, and developers who want their AI features to genuinely perform. No middlemen, no agency markup â€” just focused, expert work delivered with full transparency.</p>
                 </div>
                 <div class="flex-1 grid grid-cols-2 gap-8 reveal">
                     <div class="p-8 border border-white/5 rounded-2xl flex items-center justify-center grayscale hover:grayscale-0 transition-all cursor-default bg-white/[0.02]">
-                        <span class="text-white/20 font-bold tracking-tighter text-2xl italic">NEURALIS</span>
+                        <span class="text-white/40 font-medium tracking-tighter text-xl">SaaS Startups</span>
                     </div>
                     <div class="p-8 border border-white/5 rounded-2xl flex items-center justify-center grayscale hover:grayscale-0 transition-all cursor-default bg-white/[0.02]">
-                        <span class="text-white/20 font-bold tracking-tighter text-2xl italic">AXON LABS</span>
+                        <span class="text-white/40 font-medium tracking-tighter text-xl">Dev Tool Teams</span>
                     </div>
                     <div class="p-8 border border-white/5 rounded-2xl flex items-center justify-center grayscale hover:grayscale-0 transition-all cursor-default bg-white/[0.02]">
-                        <span class="text-white/20 font-bold tracking-tighter text-2xl italic">VERTEX AI</span>
+                        <span class="text-white/40 font-medium tracking-tighter text-xl">AI Founders</span>
                     </div>
                     <div class="p-8 border border-white/5 rounded-2xl flex items-center justify-center grayscale hover:grayscale-0 transition-all cursor-default bg-white/[0.02]">
-                        <span class="text-white/20 font-bold tracking-tighter text-2xl italic">QUANTUM</span>
+                        <span class="text-white/40 font-medium tracking-tighter text-xl">Indie Builders</span>
                     </div>
                 </div>
             </div>
@@ -271,9 +270,9 @@
                 <div class="space-y-6">
                     <a href="index.html" class="flex items-center gap-2 hover:opacity-80 transition-opacity">
                         <div class="w-10 h-10 bg-emerald rounded-lg flex items-center justify-center border border-white/10">
-                            <span class="text-gold font-bold text-xl">N</span>
+                            <span class="text-gold font-medium text-xl">N</span>
                         </div>
-                        <span class="text-2xl font-bold tracking-tight text-white">NP <span class="text-gold">Lab</span></span>
+                        <span class="text-2xl font-medium tracking-tight text-white">NP <span class="text-gold">Lab</span></span>
                     </a>
                     <p class="text-silver/40 text-sm leading-relaxed max-w-xs">
                         Architecting the next generation of enterprise intelligence through scientific prompt engineering and multi-agent systems.
@@ -299,7 +298,7 @@
 
                 <!-- Platform -->
                 <div>
-                    <h4 class="text-white font-bold mb-6 uppercase text-xs tracking-widest">Platform</h4>
+                    <h4 class="text-white font-medium mb-6 uppercase text-xs tracking-widest">Platform</h4>
                     <ul class="space-y-4 text-sm text-silver/60">
                         <li><a href="index.html" class="hover:text-gold transition-colors">Neural Home</a></li>
                         <li><a href="home2.html" class="hover:text-gold transition-colors">Enterprise Home</a></li>
@@ -310,7 +309,7 @@
 
                 <!-- Laboratory -->
                 <div>
-                    <h4 class="text-white font-bold mb-6 uppercase text-xs tracking-widest">Laboratory</h4>
+                    <h4 class="text-white font-medium mb-6 uppercase text-xs tracking-widest">Laboratory</h4>
                     <ul class="space-y-4 text-sm text-silver/60">
                         <li><a href="about.html" class="hover:text-gold transition-colors">Our Genesis</a></li>
                         <li><a href="contact.html" class="hover:text-gold transition-colors">Contact Engineers</a></li>
@@ -321,11 +320,11 @@
 
                 <!-- Protocol Newsletter -->
                 <div>
-                    <h4 class="text-white font-bold mb-6 uppercase text-xs tracking-widest">Protocol Updates</h4>
+                    <h4 class="text-white font-medium mb-6 uppercase text-xs tracking-widest">Protocol Updates</h4>
                     <p class="text-silver/40 text-xs mb-6">Receive monthly updates on latent space research and optimization techniques.</p>
                     <form class="space-y-3">
                         <input type="email" placeholder="agent@enterprise.ai" class="w-full bg-graphite border border-white/10 px-4 py-3 rounded-lg text-sm focus:outline-none focus:border-gold/50 transition-colors">
-                        <button class="w-full bg-gold text-charcoal py-3 rounded-lg font-bold hover:bg-white transition-all text-sm">Join the Protocol</button>
+                        <button class="w-full bg-gold text-charcoal py-3 rounded-lg font-medium hover:bg-white transition-all text-sm">Join the Protocol</button>
                     </form>
                 </div>
             </div>
@@ -334,7 +333,7 @@
                 <p class="text-xs text-silver/20 tracking-widest uppercase">
                     &copy; 2026 NeuroPrompt Lab. All rights reserved. Precision Guaranteed.
                 </p>
-                <div class="flex gap-8 text-[10px] text-silver/40 font-bold uppercase tracking-widest">
+                <div class="flex gap-8 text-[10px] text-silver/40 font-medium uppercase tracking-widest">
                     <a href="#" class="hover:text-gold transition-colors">Privacy Policy</a>
                     <a href="#" class="hover:text-gold transition-colors">Terms of Service</a>
                     <a href="#" class="hover:text-gold transition-colors">Security Protocol</a>
